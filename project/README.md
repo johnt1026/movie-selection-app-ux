@@ -24,3 +24,8 @@ P1 completed the earlier prototype independently. The 90-minute sample excludes 
 | 08 | Usability findings and refinement | [Homework 08](../homework/08/README.md) |
 | 09 | Iteration, components and handoff | [Homework 09](../homework/09/README.md) |
 | 10 | Final project presentation | [Homework 10](../homework/10/README.md) |
+
+## GitHub Projects
+
+- [Movie Selection App — UX/UI Coursework](https://github.com/users/johnt1026/projects/2/views/1)
+- The board tracks tasks in Todo, In Progress and Done.
